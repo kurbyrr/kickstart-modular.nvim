@@ -15,6 +15,7 @@ require('luasnip').setup {}
 -- require('luasnip.loaders.from_vscode').lazy_load()
 
 -- [[ Autocomplete Engine ]]
+vim.pack.add { { src = gh 'saghen/blink.lib' } }
 vim.pack.add { { src = gh 'saghen/blink.cmp' } }
 require('blink.cmp').setup {
   keymap = {
